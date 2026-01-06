@@ -105,3 +105,27 @@ body {
     height: 100%;
     object-fit: cover;
 }
+
+/* Testimonials */
+
+.testimonials {
+    padding: 8rem 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.testimonial {
+    padding: 3rem;
+    background: var(--glass);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--border);
+    font-weight: 300;
+}
+
+.testimonial span {
+    display: block;
+    margin-top: 1.5rem;
+    opacity: .7;
+    font-size: .9rem;
+}
